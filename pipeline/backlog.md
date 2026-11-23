@@ -12,8 +12,18 @@
 - [x] proposal-writer: client project proposal from a short brief
 - [x] presentation-outliner: talk outline and speaker notes from a topic
 - [x] budget-planner: monthly personal budget from a list of expenses
-- [ ] job-interview-coach: likely questions and STAR answers for a role
-- [ ] contract-plain-english: explain a contract clause by clause (not legal advice)
+- [x] job-interview-coach: likely questions and STAR answers for a role
+- [x] contract-plain-english: explain a contract clause by clause (not legal advice)
 - [ ] travel-itinerary-planner: day-by-day plan from dates, budget, interests
 - [ ] youtube-script-writer: hook, outline and script for a short video
 - [ ] meal-plan-generator: weekly meal plan and shopping list
+- [ ] cold-email-sequence-writer: a 3-5 email outreach sequence from an offer and a target customer
+- [ ] ad-copy-writer: Facebook, Google and TikTok ad variations from a product and audience
+- [ ] linkedin-profile-optimizer: headline, about section and experience bullets from a CV
+- [ ] seo-blog-post-writer: outline and full blog post for a keyword, with title and meta description
+- [ ] email-newsletter-writer: a weekly newsletter issue from links and notes
+- [ ] real-estate-listing-writer: property listing copy from room details and features
+- [ ] lesson-plan-maker: a lesson plan with objectives, activities and assessment for a topic and grade
+- [ ] job-description-writer: an inclusive job ad from a role summary
+- [ ] small-business-plan-writer: a one-page business plan and simple numbers from an idea
+- [ ] event-planner-checklist: timeline, checklist and budget for a party, wedding or work event

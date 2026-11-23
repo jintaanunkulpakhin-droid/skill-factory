@@ -13,3 +13,5 @@
 | 2026-11-09 | proposal-writer | live aGiiv3neN87v-oV_FUxBlw== | https://jintaanun.gumroad.com/l/chgpfe |
 | 2026-11-16 | presentation-outliner | live hgjtR0J8GqpHdVZLcnOYew== | https://jintaanun.gumroad.com/l/cwhre |
 | 2026-11-16 | budget-planner | live cDTqS0mKJj2iCT_w3GBE5w== | https://jintaanun.gumroad.com/l/kixbda |
+| 2026-11-23 | job-interview-coach | live y6DKrkiGjg_F-eRr1EPG2g== | https://jintaanun.gumroad.com/l/hxujga |
+| 2026-11-23 | contract-plain-english | live UopPxslE9wWxBhubIwGpWw== | https://jintaanun.gumroad.com/l/vyqith |
