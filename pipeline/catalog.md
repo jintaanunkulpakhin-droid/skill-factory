@@ -15,3 +15,5 @@
 | 2026-11-16 | budget-planner | live cDTqS0mKJj2iCT_w3GBE5w== | https://jintaanun.gumroad.com/l/kixbda |
 | 2026-11-23 | job-interview-coach | live y6DKrkiGjg_F-eRr1EPG2g== | https://jintaanun.gumroad.com/l/hxujga |
 | 2026-11-23 | contract-plain-english | live UopPxslE9wWxBhubIwGpWw== | https://jintaanun.gumroad.com/l/vyqith |
+| 2026-11-30 | travel-itinerary-planner | live nZm9dwKzsKQ47pL0mzkx5w== | https://jintaanun.gumroad.com/l/kmdxt |
+| 2026-11-30 | youtube-script-writer | live iVXhghpUVCr6EOKxh76joQ== | https://jintaanun.gumroad.com/l/svndbf |

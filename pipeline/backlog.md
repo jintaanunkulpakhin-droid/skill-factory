@@ -14,8 +14,8 @@
 - [x] budget-planner: monthly personal budget from a list of expenses
 - [x] job-interview-coach: likely questions and STAR answers for a role
 - [x] contract-plain-english: explain a contract clause by clause (not legal advice)
-- [ ] travel-itinerary-planner: day-by-day plan from dates, budget, interests
-- [ ] youtube-script-writer: hook, outline and script for a short video
+- [x] travel-itinerary-planner: day-by-day plan from dates, budget, interests
+- [x] youtube-script-writer: hook, outline and script for a short video
 - [ ] meal-plan-generator: weekly meal plan and shopping list
 - [ ] cold-email-sequence-writer: a 3-5 email outreach sequence from an offer and a target customer
 - [ ] ad-copy-writer: Facebook, Google and TikTok ad variations from a product and audience
