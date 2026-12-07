@@ -17,3 +17,5 @@
 | 2026-11-23 | contract-plain-english | live UopPxslE9wWxBhubIwGpWw== | https://jintaanun.gumroad.com/l/vyqith |
 | 2026-11-30 | travel-itinerary-planner | live nZm9dwKzsKQ47pL0mzkx5w== | https://jintaanun.gumroad.com/l/kmdxt |
 | 2026-11-30 | youtube-script-writer | live iVXhghpUVCr6EOKxh76joQ== | https://jintaanun.gumroad.com/l/svndbf |
+| 2026-12-07 | meal-plan-generator | live eXhNzqKZlBbbxFHenZnj8Q== | https://jintaanun.gumroad.com/l/udqkp |
+| 2026-12-07 | cold-email-sequence-writer | live sHX0RZTJzdP6DNpfOtZ3aA== | https://jintaanun.gumroad.com/l/rzikhj |

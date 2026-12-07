@@ -16,8 +16,8 @@
 - [x] contract-plain-english: explain a contract clause by clause (not legal advice)
 - [x] travel-itinerary-planner: day-by-day plan from dates, budget, interests
 - [x] youtube-script-writer: hook, outline and script for a short video
-- [ ] meal-plan-generator: weekly meal plan and shopping list
-- [ ] cold-email-sequence-writer: a 3-5 email outreach sequence from an offer and a target customer
+- [x] meal-plan-generator: weekly meal plan and shopping list
+- [x] cold-email-sequence-writer: a 3-5 email outreach sequence from an offer and a target customer
 - [ ] ad-copy-writer: Facebook, Google and TikTok ad variations from a product and audience
 - [ ] linkedin-profile-optimizer: headline, about section and experience bullets from a CV
 - [ ] seo-blog-post-writer: outline and full blog post for a keyword, with title and meta description
