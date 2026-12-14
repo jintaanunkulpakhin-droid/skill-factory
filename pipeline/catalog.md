@@ -19,3 +19,5 @@
 | 2026-11-30 | youtube-script-writer | live iVXhghpUVCr6EOKxh76joQ== | https://jintaanun.gumroad.com/l/svndbf |
 | 2026-12-07 | meal-plan-generator | live eXhNzqKZlBbbxFHenZnj8Q== | https://jintaanun.gumroad.com/l/udqkp |
 | 2026-12-07 | cold-email-sequence-writer | live sHX0RZTJzdP6DNpfOtZ3aA== | https://jintaanun.gumroad.com/l/rzikhj |
+| 2026-12-14 | ad-copy-writer | live RCHMdjMesMxCIvoUXKGpvA== | https://jintaanun.gumroad.com/l/sgissb |
+| 2026-12-14 | linkedin-profile-optimizer | live YrOSH2F8jQOxWq8WJsdWFA== | https://jintaanun.gumroad.com/l/wkgtqh |
