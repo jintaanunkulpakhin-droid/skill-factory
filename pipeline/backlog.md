@@ -20,8 +20,8 @@
 - [x] cold-email-sequence-writer: a 3-5 email outreach sequence from an offer and a target customer
 - [x] ad-copy-writer: Facebook, Google and TikTok ad variations from a product and audience
 - [x] linkedin-profile-optimizer: headline, about section and experience bullets from a CV
-- [ ] seo-blog-post-writer: outline and full blog post for a keyword, with title and meta description
-- [ ] email-newsletter-writer: a weekly newsletter issue from links and notes
+- [x] seo-blog-post-writer: outline and full blog post for a keyword, with title and meta description
+- [x] email-newsletter-writer: a weekly newsletter issue from links and notes
 - [ ] real-estate-listing-writer: property listing copy from room details and features
 - [ ] lesson-plan-maker: a lesson plan with objectives, activities and assessment for a topic and grade
 - [ ] job-description-writer: an inclusive job ad from a role summary

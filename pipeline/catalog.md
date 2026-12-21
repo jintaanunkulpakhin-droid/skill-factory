@@ -21,3 +21,5 @@
 | 2026-12-07 | cold-email-sequence-writer | live sHX0RZTJzdP6DNpfOtZ3aA== | https://jintaanun.gumroad.com/l/rzikhj |
 | 2026-12-14 | ad-copy-writer | live RCHMdjMesMxCIvoUXKGpvA== | https://jintaanun.gumroad.com/l/sgissb |
 | 2026-12-14 | linkedin-profile-optimizer | live YrOSH2F8jQOxWq8WJsdWFA== | https://jintaanun.gumroad.com/l/wkgtqh |
+| 2026-12-21 | seo-blog-post-writer | live L4w5-P1bNR7r2c5nLv5Irw== | https://jintaanun.gumroad.com/l/xnwrkz |
+| 2026-12-21 | email-newsletter-writer | live fidn4s1Nx8m7D_P00g-ilA== | https://jintaanun.gumroad.com/l/dwfrhi |
